@@ -1,6 +1,6 @@
 {
  "surum": 5,
- "guncellendi": "2026-12-03T16:10:00",
+ "guncellendi": "2026-12-03T16:20:00",
  "people": [
   {
    "tel": "",
@@ -1076,7 +1076,7 @@
    "id": "p083",
    "g": "mc",
    "n": "DEFNE KARAKUŞ",
-   "b": "Çayeli",
+   "b": "Merkez",
    "d": "Aktif",
    "s": 627,
    "k": 300,
@@ -3866,6 +3866,11 @@
   ]
  },
  "gecmis": [
+  {
+   "ts": "2026-12-03T16:20:00",
+   "by": "Eren",
+   "msg": "Defne Karakuş Merkez'e alındı; listeden çıkanlar (Cengiz Ayhan, Dilara Okumuş) listede gösterilmiyor"
+  },
   {
    "ts": "2026-12-03T16:10:00",
    "by": "Komisyon toplantısı",
